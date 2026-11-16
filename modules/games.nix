@@ -4,6 +4,7 @@
   den.aspects.games = {
     # TODO the rest of these i can do after os migration
     includes = with den.aspects; [
+      anime-games-launcher
       archipelago
       # TODO broken because gtk2 is broken
       # bizhawk

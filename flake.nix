@@ -16,6 +16,9 @@
         treefmt-nix.follows = "treefmt-nix";
       };
     };
+    anime-games-launcher = {
+      url = "github:an-anime-team/anime-games-launcher";
+    };
     bizhawk = {
       url = "github:voidlily/bizhawk/nix-flake";
       inputs = {
