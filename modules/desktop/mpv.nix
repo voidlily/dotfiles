@@ -11,6 +11,7 @@
           enable = true;
           config = {
             hwdec = "auto";
+            subs-with-matching-audio = "no";
           };
           scripts = with pkgs; [
             self'.packages.mpv_reduce_stream_cache
