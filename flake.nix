@@ -41,7 +41,6 @@
     };
     dusklight = {
       url = "git+https://github.com/twilitrealm/dusklight?submodules=1&ref=refs/tags/v1.3.1";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
     flake-file = {
       url = "github:denful/flake-file";

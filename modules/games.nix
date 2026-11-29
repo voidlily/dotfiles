@@ -9,7 +9,8 @@
       # bizhawk
       bottles
       dolphin
-      dusklight
+      # TODO broken
+      # dusklight
       # ed
       # itgmania
       # minecraft
