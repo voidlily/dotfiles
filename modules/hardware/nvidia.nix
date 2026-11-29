@@ -10,7 +10,7 @@
     nixos =
       { pkgs, ... }:
       {
-        environment.systemPackages = with pkgs; [ nvtopPackages.full ];
+        environment.systemPackages = with pkgs; [ nvtop ];
 
         # note on nvidia application profiles:
         # https://wiki.archlinux.org/title/NVIDIA#nvidia-application-profiles-rc.d

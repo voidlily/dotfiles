@@ -36,7 +36,7 @@
   # https://den.denful.dev/explanation/diagrams/#quick-start
   # nix eval ".#diag" --raw | wl-copy
   # then paste it into https://mermaid.live or something
-  flake.diag = den.lib.diag.toMermaid (
-    den.lib.diag.hostContext { host = den.hosts.x86_64-linux.homu; }
-  );
+  # flake.diag = den.lib.diag.toMermaid (
+  #   den.lib.diag.hostContext { host = den.hosts.x86_64-linux.homu; }
+  # );
 }
