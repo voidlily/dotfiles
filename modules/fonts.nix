@@ -14,7 +14,7 @@
       ])
     ];
     nixos =
-      { pkgs, ... }:
+      { pkgs, self', ... }:
       {
         fonts.enableDefaultPackages = true;
 
@@ -31,11 +31,13 @@
 
           # symbola needed for doom emacs as a fallback
           pkgs.symbola
+
+          self'.packages.ttf-hymmnos-ar-ciela
         ]
         ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
       };
     homeManager =
-      { pkgs, ... }:
+      { pkgs, self', ... }:
       {
         fonts.fontconfig.enable = true;
 
@@ -52,6 +54,8 @@
 
           # symbola needed for doom emacs as a fallback
           pkgs.symbola
+
+          self'.packages.ttf-hymmnos-ar-ciela
         ]
         ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
 
