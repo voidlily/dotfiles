@@ -23,6 +23,7 @@
       # snek
       steam
       uzdoom
+      vita3k
       vr
     ];
   };
